@@ -1,4 +1,3 @@
-# Development
 
 - **NodeJS 5.0.0+** is required
 - **Java 8+** is required
