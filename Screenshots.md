@@ -1,11 +1,12 @@
 # Screenshots
 
 - [Main](https://github.com/1ambda/kafka-connect-dashboard/wiki/Screenshots#main)
-- [Supported Commands]()
-- [Listing Connector Classes in Create Dialog]()
-- [Schema Validation]()
+- [Supported Commands](https://github.com/1ambda/kafka-connect-dashboard/wiki/Screenshots#supported-commands)
+- [Listing Connector Classes in Create Dialog](https://github.com/1ambda/kafka-connect-dashboard/wiki/Screenshots#listing-connector-classes-in-create-dialog)
+- [Schema Validation](https://github.com/1ambda/kafka-connect-dashboard/wiki/Screenshots#listing-connector-classes-in-create-dialog)
+- [Task Trace](https://github.com/1ambda/kafka-connect-dashboard/wiki/Screenshots#task-trace)
 
-- [Task Trace]()
+<br/>
 
 ## Main
 
