@@ -1,6 +1,6 @@
 Download [the latest release](https://github.com/1ambda/kafka-connect-dashboard/releases) and unzip it 
 
-## 1. Running kafkalot
+## 1. Running kafkalot-storage
 
 - **Java 8+** is required
 - **Mongo 3.10+** is required
